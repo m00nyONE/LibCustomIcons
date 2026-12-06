@@ -303,3 +303,7 @@ s["@jady1971"] = "LibCustomIcons/icons/misc8/jady1971.dds"
 s["@Notagarami"] = "LibCustomIcons/icons/misc8/Notagarami.dds"
 s["@D3afsquad"] = "LibCustomIcons/icons/misc8/D3afsquad.dds"
 a["@D3afsquad"] = {"LibCustomIcons/icons/misc8/D3afsquad_anim.dds", 49, 1, 15}
+s["@giga'chad"] = "LibCustomIcons/icons/misc8/gigachad.dds"
+a["@VexedByMe"] = {"LibCustomIcons/icons/misc8/VexedByMe_anim.dds", 27, 1, 30}
+s["@anomaliy"] = "LibCustomIcons/icons/misc8/anomaliy.dds"
+a["@FetterZwanni"] = {"LibCustomIcons/icons/misc8/FetterZwanni_anim.dds", 5, 1, 10}
