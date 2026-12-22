@@ -320,3 +320,5 @@ s["@SvenSpectral"] = "LibCustomIcons/icons/misc8/SvenSpectral.dds"
 a["@SvenSpectral"] = {"LibCustomIcons/icons/misc8/SvenSpectral_anim.dds", 6, 6, 12}
 s["@hanaueni"] = "LibCustomIcons/icons/misc8/hanaueni.dds"
 s["@Kit0glav"] = "esoui/art/icons/ability_debuff_major_brittle.dds"
+s["@Manderine76"] = "LibCustomIcons/icons/misc8/Manderine76.dds"
+a["@Manderine76"] = {"LibCustomIcons/icons/misc8/Manderine76_anim.dds", 6, 6, 12}
