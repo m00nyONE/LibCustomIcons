@@ -316,3 +316,5 @@ s["@Zver7272"] = "LibCustomIcons/icons/misc8/Zver7272.dds"
 a["@Zver7272"] = {"LibCustomIcons/icons/misc8/Zver7272_anim.dds", 4, 4, 10}
 s["@iTzNelson"] = "LibCustomIcons/icons/misc8/iTzNelson.dds"
 s["@Anyammis"] = "LibCustomIcons/icons/misc8/Anyammis.dds"
+s["@SvenSpectral"] = "LibCustomIcons/icons/misc8/SvenSpectral.dds"
+a["@SvenSpectral"] = {"LibCustomIcons/icons/misc8/SvenSpectral_anim.dds", 6, 6, 12}
