@@ -286,6 +286,7 @@ a["@LEXA_PANOS-1993"] = {"LibCustomIcons/icons/misc8/LEXA_PANOS-1993_anim.dds", 
 a["@SoloCatalyst"] = {"LibCustomIcons/icons/misc8/SoloCatalyst_anim.dds", 15, 3, 10}
 a["@pHnt0m"] = {"LibCustomIcons/icons/misc8/pHnt0m_anim.dds", 10, 4, 20}
 s["@ToffeGod"] = "LibCustomIcons/icons/misc8/ToffeGod.dds"
+a["@ToffeGod"] = {"LibCustomIcons/icons/misc8/ToffeGod_anim.dds", 6, 6, 15}
 s["@owliqx"] = "LibCustomIcons/icons/misc8/owliqx.dds"
 a["@AyTsao"] = {"LibCustomIcons/icons/misc8/AyTsao_anim.dds", 6, 3, 10}
 a["@Ormoc"] = {"LibCustomIcons/icons/misc8/Ormoc_anim.dds", 4, 1, 6}
