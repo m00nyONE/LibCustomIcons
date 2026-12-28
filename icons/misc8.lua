@@ -330,3 +330,4 @@ a["@INSANE-KANE"] = {"LibCustomIcons/icons/misc8/INSANE-KANE_anim.dds", 9, 1, 7}
 s["@Nefetiri"] = "LibCustomIcons/icons/misc8/Nefetiri.dds"
 s["@AvesoloM"] = "LibCustomIcons/icons/misc8/AvesoloM.dds"
 s["@Arusai"] = "LibCustomIcons/icons/misc8/Arusai.dds"
+s["@IdolaDeus"] = "LibCustomIcons/icons/misc8/IdolaDeus.dds"
