@@ -331,3 +331,5 @@ s["@Nefetiri"] = "LibCustomIcons/icons/misc8/Nefetiri.dds"
 s["@AvesoloM"] = "LibCustomIcons/icons/misc8/AvesoloM.dds"
 s["@Arusai"] = "LibCustomIcons/icons/misc8/Arusai.dds"
 s["@IdolaDeus"] = "LibCustomIcons/icons/misc8/IdolaDeus.dds"
+s["@nomercy.com"] = "LibCustomIcons/icons/misc8/nomercycom.dds"
+a["@nomercy.com"] = {"LibCustomIcons/icons/misc8/nomercycom_anim.dds", 8, 6, 16}
